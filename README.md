@@ -1,9 +1,3 @@
-# Olibio — USABO Campbell Adaptive Quiz
-
-Adaptive USABO Open & Semifinal practice quiz web app covering all **8 Units and 56 Chapters of Campbell Biology (12th Edition)**, powered by Next.js and the Google Gemini API.
-
-## Live Site (GitHub Pages)
-
 **https://electrolexe.github.io/Olibio/**
 
 1. Open the site in any browser.
